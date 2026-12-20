@@ -124,3 +124,28 @@ Disengage ti aiuta a mantenere una scelta fatta da te. Non ti impedisce di disat
 | Screenshot telefono | `artifacts/store/screenshots/en` e `screenshots/it` (1080×1920) |
 
 Le immagini si rigenerano con `node store/make-store-graphics.mjs`.
+
+---
+
+## Note di rilascio — 0.2.1 (versionCode 6)
+
+Da incollare in Play Console nel campo *Note di rilascio* della release, così come sono: i tag indicano la lingua. Max 500 caratteri per lingua.
+
+```
+<en-US>
+First release.
+• Choose the apps to keep under control and set one daily time budget for all of them
+• A waiting screen with a countdown appears before they open
+• Sessions of 5, 10 or 15 minutes that pause when you leave the app
+• Short prompts during the wait to help you do something else
+• No account, no ads, no internet access
+</en-US>
+<it-IT>
+Prima versione.
+• Scegli le app da tenere sotto controllo e un tempo giornaliero condiviso tra tutte
+• Prima di aprirle compare una schermata di attesa con il conto alla rovescia
+• Sessioni da 5, 10 o 15 minuti che si fermano quando esci dall'app
+• Brevi frasi durante l'attesa per aiutarti a fare altro
+• Nessun account, nessuna pubblicità, nessun accesso a internet
+</it-IT>
+```
