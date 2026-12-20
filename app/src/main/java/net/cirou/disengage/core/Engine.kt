@@ -17,7 +17,7 @@ data class Rules(
 
 data class PendingRules(val rules: Rules, val fromDay: Long)
 
-/** Una sessione scorre solo mentre si usa un'app del contenitore; altrimenti è in pausa. */
+/** Una sessione scorre solo mentre si usa un'app bloccata; altrimenti è in pausa. */
 data class Session(
     val day: Long,
     val durationMs: Long,
@@ -103,7 +103,7 @@ object Engine {
         return if (session.running) 0 else (MAX_PAUSE_MS - session.since.elapsedAt(now)).coerceAtLeast(0)
     }
 
-    /** Fa scorrere la sessione se un'app del contenitore è in uso, altrimenti la mette in pausa. */
+    /** Fa scorrere la sessione se un'app bloccata è in uso, altrimenti la mette in pausa. */
     fun setInUse(state: AppState, inUse: Boolean, now: Moment): AppState {
         val s = refresh(state, now)
         val session = s.session ?: return s

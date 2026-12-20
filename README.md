@@ -1,10 +1,10 @@
 # Disengage
 
-App Android che chiude i social in un contenitore. Si aprono solo in sessioni a tempo, con un budget giornaliero condiviso e un muro da superare ogni volta.
+App Android per tenere sotto controllo i social. Le app scelte si aprono solo in sessioni a tempo, con un budget giornaliero condiviso e un muro da superare ogni volta.
 
 ## Come funziona
 
-- **Sessione:** 5, 10 o 15 minuti, validi per tutte le app del contenitore. Il tempo scorre solo mentre ne usi una: se esci o spegni lo schermo va in pausa. Alla scadenza torna il muro, anche se l'app è aperta.
+- **Sessione:** 5, 10 o 15 minuti, validi per tutte le app scelte. Il tempo scorre solo mentre ne usi una: se esci o spegni lo schermo va in pausa. Alla scadenza torna il muro, anche se l'app è aperta.
 - **Pausa:** dopo 5 minuti la sessione si chiude e per rientrare si ripassa dal muro.
 - **Budget:** la durata della sessione viene scalata subito. Se si chiude prima, i minuti non usati tornano disponibili.
 - **Muro:** attesa di 10 s, 30 s, 1, 2, 4 e poi 5 minuti, secondo le sessioni già aperte oggi. Uscire dalla schermata la fa ripartire. Intanto scorrono frasi che invitano a fare altro, una ogni 10 secondi: si modificano in `res/values/phrases.xml` (inglese) e `res/values-it/phrases.xml` (italiano).
@@ -28,7 +28,7 @@ Poi apri Disengage, scegli le app e attiva il servizio di accessibilità quando 
 | `data/` | Stato salvato sul telefono ed elenco delle app |
 | `block/` | Servizio di accessibilità che rileva l'app in primo piano |
 | `wall/` | Schermata di blocco. Un nuovo muro implementa `Wall` |
-| `ui/` | Contenitore e regole |
+| `ui/` | Schermata principale, regole, consenso e privacy |
 
 Test: `.\gradlew testDebugUnitTest`
 

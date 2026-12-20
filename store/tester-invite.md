@@ -5,7 +5,7 @@ Prima aggiungi l'indirizzo Gmail di ogni tester all'elenco.
 
 ## Italiano
 
-Ciao! 👋 Sto per pubblicare **Disengage**, un'app Android che aiuta a usare meno i social: li metti in un "contenitore" e per aprirli devi prima aspettare qualche secondo, poi scegli quanto restare.
+Ciao! 👋 Sto per pubblicare **Disengage**, un'app Android che aiuta a usare meno i social: scegli le app da tenere sotto controllo e per aprirle devi prima aspettare qualche secondo, poi scegli quanto restare.
 
 Google mi chiede di farla provare ad almeno 12 persone per 14 giorni. Mi daresti una mano?
 
@@ -18,7 +18,7 @@ Google mi chiede di farla provare ad almeno 12 persone per 14 giorni. Mi daresti
 
 ## English
 
-Hi! 👋 I'm about to publish **Disengage**, an Android app that helps you use social media less: you put those apps in a "container", and to open one you first wait a few seconds, then choose how long to stay.
+Hi! 👋 I'm about to publish **Disengage**, an Android app that helps you use social media less: you choose the apps to keep under control, and to open one you first wait a few seconds, then choose how long to stay.
 
 Google requires at least 12 people to test it for 14 days. Could you help me out?
 

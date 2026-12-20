@@ -51,7 +51,7 @@ telefono e non ha il permesso `INTERNET`. Il modulo e la privacy policy servono 
 **Descrizione dell'uso (da incollare, in inglese)**
 
 ```
-Disengage helps users limit the time they spend in apps they select themselves. It uses the AccessibilityService API for one purpose: detecting which app is in the foreground (TYPE_WINDOW_STATE_CHANGED events, package name only). When the user opens an app they put in the "container", Disengage starts its own full-screen waiting activity; when a timed session is running, the same signal is used to count and pause session minutes.
+Disengage helps users limit the time they spend in apps they select themselves. It uses the AccessibilityService API for one purpose: detecting which app is in the foreground (TYPE_WINDOW_STATE_CHANGED events, package name only). When the user opens one of the apps they selected, Disengage starts its own full-screen waiting activity; when a timed session is running, the same signal is used to count and pause session minutes.
 
 The service is declared with canRetrieveWindowContent="false": it cannot read screen content. It performs no gestures or actions on behalf of the user, changes no settings, and never prevents users from disabling the service or uninstalling any app. Settings, the phone app and the launcher cannot be blocked. The behavior is deterministic and follows rules set by the user.
 
@@ -72,7 +72,7 @@ UsageStatsManager does not notify apps of foreground changes: it must be polled 
 - [ ] `artifacts/store/accessibility_demo.mp4` su YouTube, non in elenco
 - [ ] App creata in Play Console: nome, inglese predefinito, gratuita
 - [ ] Moduli qui sopra e scheda dello store (`listing.md`)
-- [ ] `artifacts/PlayStore/Disengage-0.2.0-5.aab` nel test chiuso
+- [ ] `artifacts/PlayStore/Disengage-0.2.1-6.aab` nel test chiuso
 - [ ] Tester: almeno 12 per 14 giorni di fila (`tester-invite.md`), se la Console lo chiede anche per questa app
 - [ ] Copia di `upload.jks` e `keystore.properties` in un posto sicuro fuori da questo PC
 - [ ] Rileggere il nome: non ho trovato app omonime sullo store, ma non è una ricerca di marchi

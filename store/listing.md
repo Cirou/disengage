@@ -18,16 +18,16 @@ Disengage: Social App Limiter
 **Short description** (max 80)
 
 ```
-Put distracting apps in a container and open them only in timed sessions.
+Keep distracting apps under control: open them only in timed sessions.
 ```
 
 **Full description** (max 4000)
 
 ```
-Disengage puts a short pause between you and the apps that eat your time. Choose your social and video apps, put them in the container, and open them only when you really mean to.
+Disengage puts a short pause between you and the apps that eat your time. Choose your social and video apps, keep them under control, and open them only when you really mean to.
 
 HOW IT WORKS
-• Put the apps that distract you in the container
+• Choose the apps you want to keep under control
 • Set how many minutes a day they can have in total
 • When you open one, a waiting screen appears first
 • After the wait, choose a 5, 10 or 15 minute session
@@ -37,10 +37,10 @@ A PAUSE THAT GROWS
 The first wait of the day lasts 10 seconds. Every new session makes it longer, up to 5 minutes. Meanwhile, short prompts invite you to do something else or ask why you are there. If you leave, the countdown restarts.
 
 FAIR WITH YOUR TIME
-• Minutes count only while you are using a container app
+• Minutes count only while you are using one of those apps
 • Leave the app or turn the screen off and the session pauses
 • Close a session early and the unused minutes go back to your daily budget
-• One daily budget is shared by all the apps in the container
+• One daily budget is shared by all the apps you chose
 
 RULES THAT HOLD WHEN YOU DON'T
 Adding apps or cutting minutes applies right away. Removing apps or adding minutes applies from the next day, so a moment of weakness does not undo your plan.
@@ -70,16 +70,16 @@ Disengage: limita i social
 **Descrizione breve** (max 80)
 
 ```
-Metti le app che ti distraggono in un contenitore e aprile solo a tempo.
+Tieni sotto controllo le app che ti distraggono: aprile solo a tempo.
 ```
 
 **Descrizione completa** (max 4000)
 
 ```
-Disengage mette una breve pausa tra te e le app che ti rubano tempo. Scegli le app social e video, mettile nel contenitore e aprile solo quando lo vuoi davvero.
+Disengage mette una breve pausa tra te e le app che ti rubano tempo. Scegli le app social e video, tienile sotto controllo e aprile solo quando lo vuoi davvero.
 
 COME FUNZIONA
-• Metti nel contenitore le app che ti distraggono
+• Scegli le app di cui vuoi mantenere il controllo
 • Decidi quanti minuti al giorno possono avere in totale
 • Quando ne apri una, compare prima una schermata di attesa
 • Finita l'attesa, scegli una sessione da 5, 10 o 15 minuti
@@ -89,10 +89,10 @@ UNA PAUSA CHE CRESCE
 La prima attesa della giornata dura 10 secondi. Ogni nuova sessione la allunga, fino a 5 minuti. Intanto brevi frasi ti invitano a fare altro o ti chiedono perché sei lì. Se esci, il conto riparte.
 
 GIUSTA CON IL TUO TEMPO
-• I minuti scorrono solo mentre usi un'app del contenitore
+• I minuti scorrono solo mentre usi una di queste app
 • Se esci dall'app o spegni lo schermo, la sessione va in pausa
 • Se chiudi prima una sessione, i minuti non usati tornano nel budget
-• Un solo budget giornaliero, condiviso tra tutte le app del contenitore
+• Un solo budget giornaliero, condiviso tra tutte le app scelte
 
 REGOLE CHE TENGONO ANCHE QUANDO TU NON CE LA FAI
 Aggiungere app o ridurre i minuti vale subito. Togliere app o aumentare i minuti vale dal giorno dopo: così un momento di debolezza non annulla il tuo piano.

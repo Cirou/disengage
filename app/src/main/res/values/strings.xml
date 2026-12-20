@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">Disengage</string>
-    <string name="service_description">Lets Disengage know which app is in the foreground, so it can show the waiting screen over the apps you put in the container. It does not read screen content and does not send any data.</string>
+    <string name="service_description">Lets Disengage know which app is in the foreground, so it can show the waiting screen over the apps you chose. It does not read screen content and does not send any data.</string>
 
-    <string name="setup_title">What goes in the container?</string>
+    <string name="setup_title">Which apps do you want to keep under control?</string>
     <string name="setup_intro">The apps you choose will only open during a timed session. They all share the same daily minutes.</string>
-    <string name="setup_done">Close the container</string>
+    <string name="setup_done">Block the apps</string>
 
     <string name="service_off_title">Blocking is off</string>
-    <string name="service_off_body">Apps in the container open with no wait and no limit. The accessibility service is needed to block them.</string>
+    <string name="service_off_body">The apps you chose open with no wait and no limit. The accessibility service is needed to block them.</string>
     <string name="service_off_restricted">If Android says the setting is restricted: Settings → Apps → Disengage → ⋮ menu → Allow restricted settings.</string>
     <string name="service_off_action">Turn on blocking</string>
 
     <string name="left_today">left today of %1$d min</string>
-    <string name="session_open">Container open</string>
+    <string name="session_open">Session in progress</string>
     <string name="session_paused">Session paused</string>
-    <string name="session_closed">Container closed</string>
+    <string name="session_closed">Apps under control</string>
     <string name="session_end">Close now</string>
     <string name="session_end_hint">Minutes you don\'t use go back to your budget.</string>
     <string name="session_pause_hint">If you don\'t reopen an app within %1$s the session ends. Minutes you don\'t use go back to your budget.</string>
@@ -29,7 +29,7 @@
     <string name="rules_note">Adding apps or cutting minutes applies right away. Removing apps or adding minutes applies from tomorrow.</string>
     <string name="rules_budget">Minutes per day: %1$d</string>
     <string name="rules_budget_until_tomorrow">Today\'s limit stays at %1$d</string>
-    <string name="rules_removed_tomorrow">Leaves the container tomorrow</string>
+    <string name="rules_removed_tomorrow">No limits from tomorrow</string>
     <string name="rules_suggested">Social and video</string>
     <string name="rules_other">Other apps</string>
     <string name="save">Save</string>
@@ -43,6 +43,6 @@
     <string name="wall_minutes">%1$d min</string>
     <string name="wall_left">Minutes left today: %1$d</string>
     <string name="wall_empty_title">That\'s enough for today</string>
-    <string name="wall_empty_body">You have used all of today\'s minutes. The container opens again tomorrow.</string>
+    <string name="wall_empty_body">You have used all of today\'s minutes. You can open your apps again tomorrow.</string>
     <string name="wall_go_home">Go to the home screen</string>
 </resources>

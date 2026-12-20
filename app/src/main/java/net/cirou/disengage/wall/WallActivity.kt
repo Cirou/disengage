@@ -45,7 +45,7 @@ import net.cirou.disengage.core.MINUTE_MS
 import net.cirou.disengage.data.Store
 import net.cirou.disengage.ui.DisengageTheme
 
-/** Copre un'app del contenitore finché non si apre una sessione. */
+/** Copre un'app bloccata finché non si apre una sessione. */
 class WallActivity : ComponentActivity() {
     private val store by lazy { Store.get(this) }
     private var target by mutableStateOf("")

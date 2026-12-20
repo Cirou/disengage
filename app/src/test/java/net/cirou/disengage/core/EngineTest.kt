@@ -14,7 +14,7 @@ class EngineTest {
 
     private fun Moment.plusMin(m: Long) = copy(wallMs = wallMs + m * MINUTE_MS, elapsedMs = elapsedMs + m * MINUTE_MS)
 
-    @Test fun blocksContainerAppsOnlyWithoutSession() {
+    @Test fun blocksChosenAppsOnlyWithoutSession() {
         assertTrue(Engine.isBlocked(base, "ig"))
         assertFalse(Engine.isBlocked(base, "maps"))
         val s = Engine.startSession(base, 10, t0)

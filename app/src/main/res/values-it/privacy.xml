@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="consent_title">Prima di attivare il blocco</string>
-    <string name="consent_intro">Disengage usa il servizio di accessibilità di Android (AccessibilityService) per sapere quale app è in primo piano, anche quando Disengage è chiusa. Serve a mostrare la schermata di attesa sulle app che hai messo nel contenitore e a contare i minuti di sessione.</string>
+    <string name="consent_intro">Disengage usa il servizio di accessibilità di Android (AccessibilityService) per sapere quale app è in primo piano, anche quando Disengage è chiusa. Serve a mostrare la schermata di attesa sulle app che hai scelto e a contare i minuti di sessione.</string>
     <!-- Titoli e testi alternati. -->
     <string-array name="consent_sections">
         <item>Cosa legge</item>
@@ -25,7 +25,7 @@
         <item>App in primo piano</item>
         <item>Se dai il consenso, il servizio di accessibilità comunica a Disengage il nome tecnico dell\'app in primo piano. Serve solo a mostrare la schermata di attesa e a contare i minuti di sessione. Non viene salvata una cronologia e non viene letto il contenuto dello schermo.</item>
         <item>App installate</item>
-        <item>Disengage legge l\'elenco delle app che si possono avviare, per farti scegliere quali mettere nel contenitore. L\'elenco completo non viene salvato.</item>
+        <item>Disengage legge l\'elenco delle app che si possono avviare, per farti scegliere quali limitare. L\'elenco completo non viene salvato.</item>
         <item>Dati salvati sul telefono</item>
         <item>Le app che hai scelto, i minuti al giorno, i minuti usati oggi, il numero di sessioni di oggi, la sessione in corso e il tuo consenso. Sono nello spazio riservato all\'app, che le altre app non possono leggere, e sono esclusi dai backup.</item>
         <item>Conservazione e cancellazione</item>

@@ -16,7 +16,10 @@ mkdirSync(work, { recursive: true });
 
 // Stesse forme di res/drawable/ic_foreground.xml.
 const shapes = [...readFileSync(join(root, 'app/src/main/res/drawable/ic_foreground.xml'), 'utf8')
-  .matchAll(/pathData="([^"]+)"/g)].map((m) => `<path fill="#F4EFE6" fill-rule="evenodd" d="${m[1]}"/>`).join('');
+  .matchAll(/<path[^>]+>/g)].map(([path]) => {
+  const get = (name, or) => path.match(new RegExp(`android:${name}="([^"]+)"`))?.[1] ?? or;
+  return `<path d="${get('pathData')}" fill="${get('fillColor', 'none')}" stroke="${get('strokeColor', 'none')}" stroke-width="${get('strokeWidth', 0)}" stroke-linecap="${get('strokeLineCap', 'butt')}" stroke-linejoin="${get('strokeLineJoin', 'miter')}"/>`;
+}).join('');
 const logo = (size) => `<svg width="${size}" height="${size}" viewBox="18 18 72 72">${shapes}</svg>`;
 
 const css = `@font-face{font-family:Urbanist;src:url("${font}");font-weight:100 900}
@@ -42,12 +45,12 @@ render('icon_512.png', 512, 512, logo(512), '', true);
 const texts = {
   en: {
     tagline: 'A pause before you scroll',
-    shots: [['w2', 'A pause before you scroll'], ['pick', 'Decide how long you stay'], ['home', 'One daily budget for all your apps'],
+    shots: [['w1', 'A pause before you scroll'], ['pick', 'Decide how long you stay'], ['home', 'One daily budget for all your apps'],
       ['rules', 'Stricter today, looser tomorrow'], ['priv', 'Everything stays on your phone']],
   },
   it: {
     tagline: 'Una pausa prima di scorrere',
-    shots: [['w3', 'Una pausa prima di scorrere'], ['pick', 'Decidi tu quanto restare'], ['home', 'Un solo budget per tutte le app'],
+    shots: [['w1', 'Una pausa prima di scorrere'], ['pick', 'Decidi tu quanto restare'], ['home', 'Un solo budget per tutte le app'],
       ['rules', 'Più severo subito, più morbido domani'], ['priv', 'Tutto resta sul tuo telefono']],
   },
 };

@@ -67,7 +67,9 @@ fun HomeScreen(
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         if (!serviceOn) item(span = { GridItemSpan(COLUMNS) }) { ServiceCard(onEnableService) }
-        item(span = { GridItemSpan(COLUMNS) }) { Dial(state, sessionLeftMs, pauseLeftMs, onEndSession) }
+        item(span = { GridItemSpan(COLUMNS) }) {
+            Dial(state, sessionLeftMs, pauseLeftMs, serviceOn, onEndSession)
+        }
         items(apps, key = { it.pkg }) { app ->
             Column(
                 Modifier
@@ -104,7 +106,13 @@ fun HomeScreen(
 }
 
 @Composable
-private fun Dial(state: AppState, sessionLeftMs: Long, pauseLeftMs: Long, onEndSession: () -> Unit) {
+private fun Dial(
+    state: AppState,
+    sessionLeftMs: Long,
+    pauseLeftMs: Long,
+    serviceOn: Boolean,
+    onEndSession: () -> Unit,
+) {
     val session = state.session
     val total = session?.durationMs ?: (state.rules.budgetMinutes * MINUTE_MS)
     val left = if (session != null) sessionLeftMs else state.budgetLeftMs
@@ -114,16 +122,19 @@ private fun Dial(state: AppState, sessionLeftMs: Long, pauseLeftMs: Long, onEndS
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
-        Text(
-            stringResource(
-                when {
-                    session == null -> R.string.session_closed
-                    session.running -> R.string.session_open
-                    else -> R.string.session_paused
-                },
-            ),
-            style = MaterialTheme.typography.titleLarge,
-        )
+        // Con il servizio spento le app non sono sotto controllo: lo dice già la scheda in alto.
+        if (session != null || serviceOn) {
+            Text(
+                stringResource(
+                    when {
+                        session == null -> R.string.session_closed
+                        session.running -> R.string.session_open
+                        else -> R.string.session_paused
+                    },
+                ),
+                style = MaterialTheme.typography.titleLarge,
+            )
+        }
         Box(contentAlignment = Alignment.Center) {
             CircularProgressIndicator(
                 progress = { (left.toFloat() / total).coerceIn(0f, 1f) },

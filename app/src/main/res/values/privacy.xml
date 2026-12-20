@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="consent_title">Before you turn on blocking</string>
-    <string name="consent_intro">Disengage uses Android\'s accessibility service (AccessibilityService) to know which app is in the foreground, even when Disengage is closed. This is needed to show the waiting screen over the apps you put in the container and to count session minutes.</string>
+    <string name="consent_intro">Disengage uses Android\'s accessibility service (AccessibilityService) to know which app is in the foreground, even when Disengage is closed. This is needed to show the waiting screen over the apps you chose and to count session minutes.</string>
     <!-- Titoli e testi alternati. -->
     <string-array name="consent_sections">
         <item>What it reads</item>
@@ -25,7 +25,7 @@
         <item>App in the foreground</item>
         <item>If you give your consent, the accessibility service tells Disengage the technical name of the app in the foreground. It is only used to show the waiting screen and to count session minutes. No history is saved and screen content is never read.</item>
         <item>Installed apps</item>
-        <item>Disengage reads the list of apps that can be launched, so you can choose which ones go in the container. The full list is not saved.</item>
+        <item>Disengage reads the list of apps that can be launched, so you can choose which ones to limit. The full list is not saved.</item>
         <item>Data saved on your phone</item>
         <item>The apps you chose, your daily minutes, the minutes used today, the number of sessions today, the current session and your consent. They are kept in the app\'s private storage, which other apps cannot read, and are excluded from backups.</item>
         <item>Retention and deletion</item>
