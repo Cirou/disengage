@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Frasi mostrate durante l'attesa, in ordine casuale. Stesso numero e ordine in values. -->
+    <string-array name="wall_phrases">
+        <!-- Cosa fare invece -->
+        <item>C\'è un messaggio a cui devi rispondere da giorni?</item>
+        <item>Quel libro che hai iniziato: a che pagina eri?</item>
+        <item>Un bicchiere d\'acqua, intanto?</item>
+        <item>Alzati e fai due passi, anche solo fino alla finestra.</item>
+        <item>Chi ti farebbe piacere sentire a voce, oggi?</item>
+        <item>Metti su una canzone e ascoltala fino in fondo.</item>
+        <item>Cinque minuti bastano per riordinare la scrivania.</item>
+        <item>Fuori che tempo fa? Vai a vedere.</item>
+        <item>Quella cosa che rimandi: e se iniziassi adesso?</item>
+        <item>Sciogli le spalle. Da quanto non lo fai?</item>
+        <item>Qual è la cosa più bella successa oggi?</item>
+        <item>Scrivi su un foglio la prima cosa che hai in testa.</item>
+        <item>Se hai sonno, riposa. Lo schermo non riposa nessuno.</item>
+        <item>C\'è qualcuno nella stanza accanto? Vai a salutare.</item>
+        <item>Una passeggiata breve è comunque una passeggiata.</item>
+        <!-- Perché lo stai aprendo -->
+        <item>Cosa stavi facendo un minuto fa?</item>
+        <item>Cerchi qualcosa di preciso o solo una distrazione?</item>
+        <item>È noia, stanchezza o curiosità?</item>
+        <item>L\'ultima volta ti ha fatto stare meglio?</item>
+        <item>Ti ricordi l\'ultimo video che hai visto?</item>
+        <item>Tra un\'ora sarai felice di averlo aperto?</item>
+        <item>Hai scelto di aprirlo o è stato il pollice?</item>
+        <!-- Incoraggiamenti -->
+        <item>Annoiarsi va bene. Le idee arrivano spesso così.</item>
+        <item>Non ti stai perdendo niente di urgente.</item>
+        <item>Il feed non finisce mai. La giornata sì.</item>
+        <item>Questa attesa l\'hai voluta tu. Avevi un buon motivo.</item>
+        <item>Puoi ancora cambiare idea. Il pulsante è qui vicino.</item>
+        <item>Fai un respiro lento. Poi decidi.</item>
+        <item>Ogni volta che lasci stare, la prossima è più facile.</item>
+        <item>La tua attenzione vale. Scegli a chi darla.</item>
+    </string-array>
+</resources>

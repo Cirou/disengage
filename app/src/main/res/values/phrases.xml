@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Frasi mostrate durante l'attesa, in ordine casuale. Stesso numero e ordine in values-it. -->
+    <string-array name="wall_phrases">
+        <!-- Cosa fare invece -->
+        <item>Is there a message you\'ve owed a reply to for days?</item>
+        <item>That book you started: what page were you on?</item>
+        <item>A glass of water, meanwhile?</item>
+        <item>Get up and take a few steps, even just to the window.</item>
+        <item>Whose voice would you like to hear today?</item>
+        <item>Put on a song and listen to it all the way through.</item>
+        <item>Five minutes are enough to tidy your desk.</item>
+        <item>What\'s the weather like? Go and see.</item>
+        <item>That thing you keep putting off: what if you started now?</item>
+        <item>Loosen your shoulders. How long has it been?</item>
+        <item>What\'s the best thing that happened today?</item>
+        <item>Write down the first thing on your mind.</item>
+        <item>If you\'re tired, rest. A screen isn\'t rest.</item>
+        <item>Is someone in the next room? Go and say hi.</item>
+        <item>A short walk is still a walk.</item>
+        <!-- Perché lo stai aprendo -->
+        <item>What were you doing a minute ago?</item>
+        <item>Looking for something specific, or just a distraction?</item>
+        <item>Is it boredom, tiredness or curiosity?</item>
+        <item>Did it make you feel better last time?</item>
+        <item>Do you remember the last video you watched?</item>
+        <item>In an hour, will you be glad you opened it?</item>
+        <item>Did you choose to open it, or did your thumb?</item>
+        <!-- Incoraggiamenti -->
+        <item>Being bored is fine. Ideas often start there.</item>
+        <item>You\'re not missing anything urgent.</item>
+        <item>The feed never ends. Your day does.</item>
+        <item>You asked for this wait. You had a good reason.</item>
+        <item>You can still change your mind. The button is right there.</item>
+        <item>Take one slow breath. Then decide.</item>
+        <item>Every time you let it go, the next one gets easier.</item>
+        <item>Your attention is worth something. Choose who gets it.</item>
+    </string-array>
+</resources>

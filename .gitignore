@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+*.apk
+*.aab
+keystore.properties
+
+# File di rilascio e video: pesanti, da conservare a parte
+artifacts/PlayStore/
+*.mp4

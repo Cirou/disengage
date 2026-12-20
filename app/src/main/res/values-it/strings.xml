@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Permette a Disengage di sapere quale app è in primo piano, per mostrare la schermata di blocco sulle app che hai messo nel contenitore. Non legge il contenuto dello schermo e non invia dati.</string>
+
+    <string name="setup_title">Cosa metti nel contenitore?</string>
+    <string name="setup_intro">Le app che scegli si apriranno solo durante una sessione a tempo. I minuti della giornata sono condivisi tra tutte.</string>
+    <string name="setup_done">Chiudi il contenitore</string>
+
+    <string name="service_off_title">Il blocco non è attivo</string>
+    <string name="service_off_body">Le app del contenitore si aprono senza attesa e senza limiti. Per bloccarle serve il servizio di accessibilità.</string>
+    <string name="service_off_restricted">Se Android dice che l\'impostazione è limitata: Impostazioni → App → Disengage → menu ⋮ → Consenti impostazioni limitate.</string>
+    <string name="service_off_action">Attiva il blocco</string>
+
+    <string name="left_today">rimasti oggi su %1$d min</string>
+    <string name="session_open">Contenitore aperto</string>
+    <string name="session_paused">Sessione in pausa</string>
+    <string name="session_closed">Contenitore chiuso</string>
+    <string name="session_end">Chiudi adesso</string>
+    <string name="session_end_hint">I minuti che non usi tornano nel budget.</string>
+    <string name="session_pause_hint">Se non riapri un\'app entro %1$s la sessione si chiude. I minuti che non usi tornano nel budget.</string>
+    <string name="open_hint">Tocca un\'app per iniziare una sessione.</string>
+    <string name="open_hint_session">Tocca un\'app per aprirla.</string>
+    <string name="edit_rules">Modifica le regole</string>
+    <string name="pending_note">Da domani entrano in vigore le regole più permissive che hai scelto.</string>
+    <string name="one_minute_left">Disengage: manca un minuto</string>
+
+    <string name="rules_title">Regole</string>
+    <string name="rules_note">Aggiungere app o ridurre i minuti vale subito. Togliere app o aumentare i minuti vale da domani.</string>
+    <string name="rules_budget">Minuti al giorno: %1$d</string>
+    <string name="rules_budget_until_tomorrow">Il limite di oggi resta %1$d</string>
+    <string name="rules_removed_tomorrow">Esce dal contenitore domani</string>
+    <string name="rules_suggested">Social e video</string>
+    <string name="rules_other">Altre app</string>
+    <string name="save">Salva</string>
+    <string name="cancel">Annulla</string>
+
+    <string name="wall_title">Vuoi davvero aprire %1$s?</string>
+    <string name="wall_waiting">Aspetta qui. Se esci, il conto riparte.</string>
+    <string name="wall_session_number">Sessione numero %1$d di oggi</string>
+    <string name="wall_leave">Lascia stare</string>
+    <string name="wall_choose">Quanto tempo ti serve?</string>
+    <string name="wall_minutes">%1$d min</string>
+    <string name="wall_left">Minuti rimasti per oggi: %1$d</string>
+    <string name="wall_empty_title">Per oggi basta così</string>
+    <string name="wall_empty_body">Hai usato tutti i minuti di oggi. Il contenitore si riapre domani.</string>
+    <string name="wall_go_home">Torna alla home</string>
+</resources>

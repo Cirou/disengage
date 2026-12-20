@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">Before you turn on blocking</string>
+    <string name="consent_intro">Disengage uses Android\'s accessibility service (AccessibilityService) to know which app is in the foreground, even when Disengage is closed. This is needed to show the waiting screen over the apps you put in the container and to count session minutes.</string>
+    <!-- Titoli e testi alternati. -->
+    <string-array name="consent_sections">
+        <item>What it reads</item>
+        <item>The technical name of the app that comes to the foreground. It is used on the spot and no history is kept.</item>
+        <item>What it doesn\'t do</item>
+        <item>It does not read text, messages, passwords or any other screen content. It does not send or share anything: Disengage has no internet access.</item>
+        <item>You can change your mind</item>
+        <item>Turn the service off whenever you want in Settings → Accessibility. Without it, blocking does not work.</item>
+        <item>If you accept</item>
+        <item>If the service is off, the accessibility settings open: tap Disengage (on some phones it is under “Installed apps”) and turn it on. Android shows a standard warning about full control of the device: Disengage only uses what is described here.</item>
+    </string-array>
+    <string name="consent_accept">I accept</string>
+    <string name="consent_decline">I don\'t accept</string>
+
+    <string name="privacy_title">Privacy policy</string>
+    <string name="close">Close</string>
+    <!-- Sintesi di https://cirou.app/apps/disengage/privacy/: vanno aggiornate insieme. -->
+    <string-array name="privacy_sections">
+        <item>In short</item>
+        <item>Disengage does not collect, send or share personal data. Everything stays on your phone. The app has no internet access, no ads and no analytics.</item>
+        <item>App in the foreground</item>
+        <item>If you give your consent, the accessibility service tells Disengage the technical name of the app in the foreground. It is only used to show the waiting screen and to count session minutes. No history is saved and screen content is never read.</item>
+        <item>Installed apps</item>
+        <item>Disengage reads the list of apps that can be launched, so you can choose which ones go in the container. The full list is not saved.</item>
+        <item>Data saved on your phone</item>
+        <item>The apps you chose, your daily minutes, the minutes used today, the number of sessions today, the current session and your consent. They are kept in the app\'s private storage, which other apps cannot read, and are excluded from backups.</item>
+        <item>Retention and deletion</item>
+        <item>Counters reset every day. Everything else is deleted when you uninstall Disengage or clear its data in Android settings.</item>
+        <item>Withdrawing consent</item>
+        <item>You can turn the service off at any time in Settings → Accessibility.</item>
+        <item>Contact</item>
+        <item>Disengage is developed by Cirou Studio. For any privacy request write to privacy@cirou.app.</item>
+        <item>Full version</item>
+        <item>https://cirou.app/apps/disengage/privacy/</item>
+        <item>Last updated</item>
+        <item>20 December 2026</item>
+    </string-array>
+</resources>

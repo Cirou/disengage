@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="consent_title">Prima di attivare il blocco</string>
+    <string name="consent_intro">Disengage usa il servizio di accessibilità di Android (AccessibilityService) per sapere quale app è in primo piano, anche quando Disengage è chiusa. Serve a mostrare la schermata di attesa sulle app che hai messo nel contenitore e a contare i minuti di sessione.</string>
+    <!-- Titoli e testi alternati. -->
+    <string-array name="consent_sections">
+        <item>Cosa legge</item>
+        <item>Il nome tecnico dell\'app che passa in primo piano. Lo usa sul momento e non ne conserva una cronologia.</item>
+        <item>Cosa non fa</item>
+        <item>Non legge testi, messaggi, password o altri contenuti dello schermo. Non invia e non condivide nulla: Disengage non ha accesso a internet.</item>
+        <item>Puoi cambiare idea</item>
+        <item>Il servizio si disattiva quando vuoi, da Impostazioni → Accessibilità. Senza, il blocco non funziona.</item>
+        <item>Se accetti</item>
+        <item>Se il servizio è spento si aprono le impostazioni di accessibilità: tocca Disengage (su alcuni telefoni è dentro «App installate») e attivalo. Android mostra un avviso standard sul controllo completo del dispositivo: Disengage usa solo quanto descritto qui.</item>
+    </string-array>
+    <string name="consent_accept">Accetto</string>
+    <string name="consent_decline">Non accetto</string>
+
+    <string name="privacy_title">Informativa sulla privacy</string>
+    <string name="close">Chiudi</string>
+    <!-- Sintesi di https://cirou.app/apps/disengage/privacy/: vanno aggiornate insieme. -->
+    <string-array name="privacy_sections">
+        <item>In breve</item>
+        <item>Disengage non raccoglie, non invia e non condivide dati personali. Tutto resta sul tuo telefono. L\'app non ha accesso a internet e non contiene pubblicità né strumenti di analisi.</item>
+        <item>App in primo piano</item>
+        <item>Se dai il consenso, il servizio di accessibilità comunica a Disengage il nome tecnico dell\'app in primo piano. Serve solo a mostrare la schermata di attesa e a contare i minuti di sessione. Non viene salvata una cronologia e non viene letto il contenuto dello schermo.</item>
+        <item>App installate</item>
+        <item>Disengage legge l\'elenco delle app che si possono avviare, per farti scegliere quali mettere nel contenitore. L\'elenco completo non viene salvato.</item>
+        <item>Dati salvati sul telefono</item>
+        <item>Le app che hai scelto, i minuti al giorno, i minuti usati oggi, il numero di sessioni di oggi, la sessione in corso e il tuo consenso. Sono nello spazio riservato all\'app, che le altre app non possono leggere, e sono esclusi dai backup.</item>
+        <item>Conservazione e cancellazione</item>
+        <item>I conteggi si azzerano ogni giorno. Tutto il resto si cancella disinstallando Disengage o svuotando i suoi dati dalle impostazioni di Android.</item>
+        <item>Revoca del consenso</item>
+        <item>Puoi disattivare il servizio in qualsiasi momento da Impostazioni → Accessibilità.</item>
+        <item>Contatti</item>
+        <item>Disengage è sviluppata da Cirou Studio. Per qualsiasi richiesta sulla privacy scrivi a privacy@cirou.app.</item>
+        <item>Versione completa</item>
+        <item>https://cirou.app/apps/disengage/privacy/</item>
+        <item>Ultimo aggiornamento</item>
+        <item>20 dicembre 2026</item>
+    </string-array>
+</resources>
